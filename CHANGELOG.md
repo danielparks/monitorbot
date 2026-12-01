@@ -17,6 +17,7 @@ All notable changes to this project will be documented in this file.
 * Update [rustls-webpki] and [webpki-root-certs] to distrust known weak intermediate certificates from eMudhra/emSign ([RUSTSEC-2026-0382] and [RUSTSEC-2026-0383], respectively).
 * Update [rustls-webpki] to distrust known weak intermediate certificates from eMudhra/emSign ([RUSTSEC-2026-0382]).
 * Update [tokio] to avoid unsafe I/O ([RUSTSEC-2026-0386]).
+* Update [url] to avoid stack overflow ([RUSTSEC-2026-0592]).
 
 [rand]: https://github.com/rust-random/rand
 [RUSTSEC-2026-0097]: https://rustsec.org/advisories/RUSTSEC-2026-0097
@@ -36,6 +37,8 @@ All notable changes to this project will be documented in this file.
 [RUSTSEC-2026-0383]: https://rustsec.org/advisories/RUSTSEC-2026-0383
 [tokio]: https://github.com/tokio-rs/tokio
 [RUSTSEC-2026-0386]: https://rustsec.org/advisories/RUSTSEC-2026-0386
+[url]: https://github.com/servo/rust-url
+[RUSTSEC-2026-0592]: https://rustsec.org/advisories/RUSTSEC-2026-0592
 
 ## Release 0.0.3 (2026-03-20)
 
