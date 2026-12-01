@@ -18,6 +18,7 @@ All notable changes to this project will be documented in this file.
 * Update [rustls-webpki] to distrust known weak intermediate certificates from eMudhra/emSign ([RUSTSEC-2026-0382]).
 * Update [tokio] to avoid unsafe I/O ([RUSTSEC-2026-0386]).
 * Update [url] to avoid stack overflow ([RUSTSEC-2026-0592]).
+* Remove dependency on unmaintained [chrono] crate ([RUSTSEC-2026-0543]). Unfortunately this means that logging will be timestamped in UTC.
 
 [rand]: https://github.com/rust-random/rand
 [RUSTSEC-2026-0097]: https://rustsec.org/advisories/RUSTSEC-2026-0097
@@ -39,6 +40,8 @@ All notable changes to this project will be documented in this file.
 [RUSTSEC-2026-0386]: https://rustsec.org/advisories/RUSTSEC-2026-0386
 [url]: https://github.com/servo/rust-url
 [RUSTSEC-2026-0592]: https://rustsec.org/advisories/RUSTSEC-2026-0592
+[chrono]: https://github.com/chronotope/chrono
+[RUSTSEC-2026-0543]: https://rustsec.org/advisories/RUSTSEC-2026-0543
 
 ## Release 0.0.3 (2026-03-20)
 
